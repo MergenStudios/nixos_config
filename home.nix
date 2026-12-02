@@ -5,7 +5,7 @@
 {
   imports = [
     ./plasma.nix
-  ]
+  ];
 
   home.stateVersion = "25.05";
 
