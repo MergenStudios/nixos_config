@@ -3,6 +3,10 @@
 { pkgs, ... }:
 
 {
+  imports = [
+    ./plasma.nix
+  ]
+
   home.stateVersion = "25.05";
 
   programs.home-manager.enable = true;
@@ -39,10 +43,4 @@
     # Dev
     uv
   ];
-
-  # --- KDE Plasma (plasma-manager) ---
-  programs.plasma = {
-    enable = true;
-    # workspace.clickItemTo = "open";
-  };
 }
